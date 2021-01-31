@@ -7,3 +7,8 @@
 # Dialoge
 
 "As you let go of your past, a new pathway opens"
+
+# Copyrights
+* Rick: https://opengameart.org/content/rick
+* Sounds: https://opengameart.org/content/nes-8-bit-sound-effects
+* Alternativ-Sounds (nicht verwendet): https://opengameart.org/content/rpg-sound-pack
